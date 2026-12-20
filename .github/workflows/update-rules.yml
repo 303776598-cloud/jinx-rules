@@ -2,8 +2,9 @@ name: Update Jinx ad-only rules
 
 on:
   schedule:
-    # 每天 03:17（北京时间）跑一次；GitHub 定时任务可能延迟几分钟到半小时
-    - cron: "17 19 * * *"
+    # 每小时第 17 分跑一次（UTC），即北京时间每小时 :17
+    # GitHub 定时任务是排队执行，高峰时可能延迟几分钟到半小时
+    - cron: "17 * * * *"
   workflow_dispatch: {}
   push:
     paths:
@@ -39,7 +40,7 @@ jobs:
           for f in jinx-ad-only.txt jinx-ad-only-lite.txt jinx-ad-only-hosts.txt; do
             test -s "$f" || { echo "缺少输出：$f"; exit 1; }
           done
-          n=$(grep -cE '^[a-z0-9.-]+$' jinx-ad-only.txt || true)
+          n=$(tr -d '\r' < jinx-ad-only.txt | grep -cE '^[a-z0-9.-]+$' || true)
           echo "域名规则数：$n"
           test "$n" -ge 400 || { echo "规则过少，疑似上游异常，已中止"; exit 1; }
 
