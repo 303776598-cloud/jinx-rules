@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 白名单：功能保护（可选，按需启用）
-#  更新 2026-12-20 ｜ 35 条
+#  更新 2026-12-20 ｜ 26 条
 # ------------------------------------------------------------
 #  白名单优先级高于黑名单，放行一个主域会连带放行该主域下的广告。
 #  所以这里只放「与广告无关、误拦后影响明显」的功能域名，请逐条按需启用。
@@ -13,15 +13,6 @@ weixin.qq.com
 wechat.com
 alipay.com
 unionpay.com
-itunes.apple.com
-apps.apple.com
-iosapps.itunes.apple.com
-bag.itunes.apple.com
-amp-api.apps.apple.com
-appstore.com
-cdn-apple.com
-aaplimg.com
-apple-dns.net
 alicdn.com
 hdslb.com
 bilivideo.com
