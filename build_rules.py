@@ -229,11 +229,14 @@ def main() -> int:
     for path, body in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         if path.exists():
-            old = path.read_text(encoding="utf-8")
-            if re.sub(r"更新 \d{4}-\d{2}-\d{2}", "更新 __BUILD_DATE__", old) == body:
+            raw = path.read_bytes()
+            old = raw.replace(b"\r\n", b"\n").decode("utf-8", "ignore")
+            same_text = re.sub(r"更新 \d{4}-\d{2}-\d{2}", "更新 __BUILD_DATE__", old) == body
+            # 文本一致且换行仍是 LF 才算真正无变化；CRLF 会触发重写，避免下游 grep/hosts 解析异常
+            if same_text and b"\r\n" not in raw:
                 print(f"无变化：{path.name}")
                 continue
-        path.write_text(body.replace(DATE_PLACEHOLDER, today), encoding="utf-8")
+        path.write_text(body.replace(DATE_PLACEHOLDER, today), encoding="utf-8", newline="\n")
         changed.append(path.name)
 
     print(f"规则 {len(block)} 条（全球 {len(world)} / 国内 {len(cn)}），精简 {len(lite)} 条，白名单 {len(allow)} 条")
