@@ -18,13 +18,13 @@ jinx-allowlist.txt                   功能保护白名单（26 条，本地按�
 ## 订阅地址
 
 ```
-https://raw.githubusercontent.com/<用户名>/<仓库名>/main/jinx-ad-only.txt
+https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-ad-only.txt
 ```
 
 国内直连 raw 慢可换 jsDelivr（有缓存，见 FAQ）：
 
 ```
-https://cdn.jsdelivr.net/gh/<用户名>/<仓库名>@main/jinx-ad-only.txt
+https://cdn.jsdelivr.net/gh/303776598-cloud/jinx-rules@main/jinx-ad-only.txt
 ```
 
 打开 Jinx →「规则」→「第三方规则」→ 新增 →「订阅」→ 粘贴地址 → 保存并启用。
