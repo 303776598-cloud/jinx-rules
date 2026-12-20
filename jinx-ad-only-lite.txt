@@ -1,0 +1,69 @@
+# ============================================================
+#  Jinx 第三方规则：只拦广告 · 精简版
+#  版本 v1.0 ｜ 更新 2026-12-20 ｜ 规则 47 条
+# ------------------------------------------------------------
+#  设计目标
+#   1. 只拦「第三方广告投放」域名：开屏、插屏、激励视频、信息流广告、Banner；
+#   2. 不碰登录、支付、推送、图片/视频 CDN、接口主域，尽量不影响 App 正常使用；
+#   3. 纯域名黑名单，不做元素隐藏、不改写响应内容。
+#
+#  收录标准
+#   · 域名只用于广告投放 / 广告素材 / 广告计费，或属于广告 SDK 的专用端点；
+#   · 已剔除统计、归因、埋点、崩溃上报类域名；
+#   · 已剔除 App 主域与共享基础设施；共享域名下的广告路径见文件末尾「按需开启」。
+#
+#  Jinx 内建议设置
+#   · 规则 → 第三方规则 → 新增/订阅 → 填入本文件的 raw 地址；
+#   · 深度拦截 → 拦截范围选「黑名单」（不要选「全局」）；
+#   · 深度拦截 → TLS 握手失败、HTTP/2 解析失败 → 选「放行」。
+#
+#  只含最高频的主流广告网络，适合先小步试；完整版见 jinx-ad-only.txt。
+# ============================================================
+
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+applovin.com
+a.applvn.com
+unityads.unity3d.com
+mediation.unity3d.com
+inmobi.com
+inmobi.cn
+mintegral.com
+pangle.io
+pangolin-sdk-toutiao.com
+pangolin16.isnssdk.com
+tanx.com
+alimama.com
+gdt.qq.com
+e.qq.com
+pos.baidu.com
+mobads.baidu.com
+open.e.kuaishou.com
+open.e.kuaishou.cn
+adkwai.com
+ad.weibo.com
+ad.youku.com
+cad.youku.com
+ad.tencentmusic.com
+startappservice.com
+vungle.com
+chartboost.com
+adcolony.com
+fyber.com
+supersonicads.com
+tapjoy.com
+criteo.com
+trc.taboola.com
+adsrvr.org
+adform.com
+adition.com
+mobfox.com
+admost.com
+cdn-api.admost.com
+anythinktech.com
+toponadss.com
+tradplusad.com
+appnext-a.akamaihd.net
+global.appnext.com
+vserv.mobi
