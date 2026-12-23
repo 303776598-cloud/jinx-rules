@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 第三方规则：只拦广告（Ad-Only）
-#  版本 v1.0 ｜ 更新 2026-12-20 ｜ 规则 873 条
+#  版本 v1.0 ｜ 更新 2026-12-24 ｜ 规则 874 条
 # ------------------------------------------------------------
 #  设计目标
 #   1. 只拦「第三方广告投放」域名：开屏、插屏、激励视频、信息流广告、Banner；
@@ -148,6 +148,7 @@ ads-m.rustore.ru
 ads-proxy-aka.prod.bo.canal.canalplustech.pro
 ads-resources.waze.com
 ads-router-noneu.truecaller.com
+ads-sams.roocdn.com
 ads-sdk.mattel163.com
 ads-sdk.nianticlabs.com
 ads-segment-profile-noneu.truecaller.com
