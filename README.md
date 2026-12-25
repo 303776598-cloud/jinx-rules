@@ -9,19 +9,34 @@
 ```
 .github/workflows/update-rules.yml   每天 03:17（北京时间）自动生成并提交
 build_rules.py                       生成器：拉上游、清洗、重写文件
-jinx-ad-only.txt                     完整版（约 870 条，Jinx 订阅这个）
+
+jinx-ad-only.txt                     完整版主规则（约 870 条，先订阅这个）
 jinx-ad-only-lite.txt                精简版（47 条，先试水用）
 jinx-ad-only-hosts.txt               hosts 兜底格式
-jinx-allowlist.txt                   功能保护白名单（26 条，本地按需启用）
+jinx-allowlist.txt                   功能保护白名单（35 条，本地按需启用）
+
+jinx-cn-extra.txt                    可选加强：国内 App 广告长尾域名（约 930 条）
+jinx-reward-ads.txt                  可选：穿山甲/巨量激励广告专项（10 条，静态）
+jinx-telemetry.txt                   可选：统计/埋点/崩溃上报（236 条，独立开关）
 ```
 
 ## 订阅地址
+
+主规则（只拦广告，最稳）：
 
 ```
 https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-ad-only.txt
 ```
 
-国内直连 raw 慢可换 jsDelivr（有缓存，见 FAQ）：
+可选加强，按需再加一条订阅：
+
+```
+https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-cn-extra.txt
+https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-reward-ads.txt
+https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-telemetry.txt
+```
+
+国内直连 raw 慢可把域名换成 jsDelivr（有缓存，见 FAQ）：
 
 ```
 https://cdn.jsdelivr.net/gh/303776598-cloud/jinx-rules@main/jinx-ad-only.txt
@@ -31,18 +46,28 @@ https://cdn.jsdelivr.net/gh/303776598-cloud/jinx-rules@main/jinx-ad-only.txt
 
 > 仓库里的文件名刻意用 ASCII，避免中文名在订阅 URL 里被编码出错。
 
+### 各清单怎么选
+
+| 文件 | 拦什么 | 风险 |
+| --- | --- | --- |
+| jinx-ad-only.txt | 广告网络、广告 SDK | 最低，只收广告专用域名 |
+| jinx-cn-extra.txt | 国内长尾广告域名 | 低，个别 App 异常就把被拦域名加白名单 |
+| jinx-reward-ads.txt | 激励视频广告接口 | 拦后激励解锁可能失效，纯广告清理用 |
+| jinx-telemetry.txt | 使用统计、行为上报、崩溃日志 | 不影响打开 App；已排除推送/深链/归因 SDK |
+
 ## 每天它做了什么
 
 1. 拉 AdGuard `MobileFilter` / `ChineseFilter` 的 `adservers` 段；
 2. 解析 `||domain^`，只取域名；
 3. 过一遍剔除名单：统计、归因、埋点、推送、共享 CDN、App 主域（见 `EXCLUDE_*`）；
 4. 国内清单只留「名字里明确带广告标识」的域名，其余噪声丢弃；
-5. 去重排序，重写 4 个规则文件；
-6. **内容没变就不写文件、不提交**（比对时忽略日期行），git 历史里只留真实变化。
+5. 另从 anti-AD 域名清单筛国内广告长尾，生成 `jinx-cn-extra.txt`；
+6. 从 Geosite telemetry 分类筛统计/埋点域名，生成 `jinx-telemetry.txt`；
+7. 去重排序，重写各规则文件；**内容没变就不写文件、不提交**（比对时忽略日期行）。
 
 ## 怎么确认它在工作
 
-- Actions 日志末尾会打印：`规则 8xx 条（全球 xxx / 国内 xx），精简 xx 条，白名单 xx 条` 和 `已更新：...`；
+- Actions 日志末尾会打印各清单条数与 `已更新：...`；
 - 规则文件头部的 `更新 YYYY-MM-DD` 是最后一次**真实变更**的日期，不是每天刷新；
 - Jinx 里看该规则组的条数是否与仓库一致。
 
@@ -63,12 +88,12 @@ https://cdn.jsdelivr.net/gh/303776598-cloud/jinx-rules@main/jinx-ad-only.txt
 
 **Jinx 里还是旧规则？** `raw.githubusercontent.com` 有几分钟 CDN 缓存；jsDelivr 对 `@main` 的缓存更久（约 12 小时）。要尽快生效就用 raw 地址。
 
-**上游改版导致规则变少？** 脚本设了 400 条下限，低于它直接失败退出，不会把残缺清单推上去。
+**上游改版导致规则变少？** 主规则脚本设了 400 条下限，低于它直接失败退出，不会把残缺清单推上去。
 
 **可以用私有仓库吗？** 不行，raw 私有地址需要 token，Jinx 填不了，请保持 Public。
 
-**会不会误拦导致 App 打不开？** 规则只收广告专用域名，且剔除了统计/推送/CDN/主域；万一仍出问题，按 `jinx-allowlist.txt` 的做法逐条放行并复测。
+**会不会误拦导致 App 打不开？** 广告规则只收广告专用域名，且剔除了统计/推送/CDN/主域；telemetry 清单单独订阅、已排除推送与跳转 SDK。万一仍出问题，按 `jinx-allowlist.txt` 的做法逐条放行并复测。
 
 ## 许可
 
-域名主体来自 AdGuard 过滤器（GPLv3）的广告域名段，经清洗与重制；本仓库生成物同样以 GPLv3 提供。
+域名主体来自 AdGuard 过滤器（GPLv3）的广告域名段与 Geosite 分类清单，经清洗与重制；本仓库生成物同样以 GPLv3 提供。
