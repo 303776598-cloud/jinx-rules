@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 可选加强清单：统计 / 埋点 / 崩溃上报（Telemetry）
-#  更新 2026-12-25 ｜ 236 条
+#  更新 2026-12-25 ｜ 221 条
 # ------------------------------------------------------------
 #  与广告规则分开订阅：这里拦的是「使用统计、行为上报、崩溃日志」，
 #  不是广告。拦截后不影响打开 App，但会：
@@ -28,10 +28,7 @@ adashxgc.ut.taobao.com
 adobestats.io
 adsh.m.taobao.com
 akstat.io
-alog.umeng.com
 alog.umengcloud.com
-alogs.umeng.com
-alogus.umeng.com
 analytics-stage.wildberries.ru
 analytics.163.com
 analytics.cloud.unity3d.com
@@ -67,7 +64,6 @@ browser-intake-datadoghq.com
 browser.events.data.msn.cn
 browser.events.data.msn.com
 btrace.qq.com
-bugly.qq.com
 c-adash.m.taobao.com
 cafe.github.com
 cdn.amplitude.com
@@ -75,7 +71,6 @@ cdn.eu.amplitude.com
 clickstream.sberbank.ru
 cloudflareinsights-cn.com
 cloudflareinsights.com
-cnlogs.umeng.com
 cnlogs.umengcloud.com
 collector.github.com
 collector.xhamster.com
@@ -99,21 +94,18 @@ dc-uo.api.leiniao.com
 dc-ut.api.leiniao.com
 dc.applicationinsights.azure.com
 dc.services.visualstudio.com
-disney.my.sentry.io
+dig.bdurl.net
 e.stat.ykimg.com
 engagement-static.amplitude.com
 engagement-static.eu.amplitude.com
 error-tracking.megamarket.tech
 extlog.snssdk.com
 fclog.baidu.com
-firebase-settings.crashlytics.com
 firebaselogging-pa.googleapis.com
 firebaselogging.googleapis.com
-flurry.com
 gs.amplitude.com
 gs.eu.amplitude.com
 h-adashx.ut.ele.me
-h-adashx.ut.taobao.com
 h-adashx.ut.youku.com
 h-adashx4yt.ut.taobao.com
 htrace.wetvinfo.com
@@ -159,22 +151,17 @@ metrika.yandex.com
 metrika.yandex.net
 metrika.yandex.ru
 mmstat.com
+mon.zijieapi.com
 monitor.music.qq.com
 monitor.uu.qq.com
 mtrace.qq.com
 nelreports.net
-o207216.ingest.sentry.io
-o207216.ingest.us.sentry.io
-o33249.ingest.sentry.io
-o33249.ingest.us.sentry.io
-o4504926511693824.ingest.sentry.io
 p-log.ykimg.com
 passport-log.youku.com
 paypalbeacon.com
 perf-events.cloud.unity3d.com
 perf.cloud.unity3d.com
 pimlog.baidu.com
-plbslog.umeng.com
 qms-report-o.api.leiniao.com
 qms-report-t.api.leiniao.com
 regionconfig.amplitude.com
@@ -232,9 +219,7 @@ tracing-http.megamarket.tech
 tracking.mcdonalds.com.cn
 trackingprd.hwwt8.com
 trackserver.shuxinyc.com
-ulogs.umeng.com
 ulogs.umengcloud.com
-update.crashlytics.com
 v6-adashx.ut.cainiao.com
 v6-adashx.ut.ele.me
 v6-adashx.ut.taobao.com
@@ -247,5 +232,3 @@ wlog.kuaishou.com
 yandex-metrica.ru
 yandexmetrica.com
 zhihu-web-analytics.zhihu.com
-mon.zijieapi.com
-dig.bdurl.net
