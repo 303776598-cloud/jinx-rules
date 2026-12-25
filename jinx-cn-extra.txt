@@ -1,9 +1,9 @@
 # ============================================================
 #  Jinx 可选加强清单：国内 App 广告域名（anti-AD 筛选）
-#  更新 2026-12-25 ｜ 935 条
+#  更新 2026-12-25 ｜ 932 条
 # ------------------------------------------------------------
 #  主规则 jinx-ad-only.txt 覆盖不到的长尾国内广告域名，从 anti-AD
-#  （11 万域名）里筛「名字带广告标识」的挑出来，不含统计/业务域名。
+#  （112k 域名）里筛「名字带广告标识」的挑出来，不含统计/业务域名。
 #
 #  用法：单独加一条订阅。装上后广告更少，但个别 App 若出现异常
 #        （白屏、图片不显示、登录失败），把它被拦的域名加进白名单即可。
@@ -160,7 +160,6 @@ ad.edugram.com
 ad.egou.com
 ad.eroplay.tech
 ad.evozi.com
-ad.flurry.com
 ad.funp.com
 ad.funshion.org.cn
 ad.fx168api.com
@@ -407,7 +406,6 @@ ads.exosrv.com
 ads.feedly.com
 ads.fetnet.net
 ads.finance.yahoo.com
-ads.flurry.com
 ads.funmora.com
 ads.genieessp.com
 ads.gionee.com
@@ -664,7 +662,6 @@ dsp-impr2.youdao.com
 dsp-track-global.zmaticoo.com
 dsp-x.jd.com
 dsp.adfarm1.adition.com
-dsp.ads.umeng.com
 dsp.ali213.net
 dsp.aparat.com
 dsp.brand.sogo.com
