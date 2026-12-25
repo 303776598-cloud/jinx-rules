@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 合并全集：广告 + 国内加强 + 激励广告 + 统计埋点（All-in-One）
-#  更新 2026-12-25 ｜ 2046 条
+#  更新 2026-12-25 ｜ 2031 条
 # ------------------------------------------------------------
 #  这是一个文件合并了下面几份清单，只想用一条订阅就填本地址：
 #   · jinx-ad-only.txt     主广告规则（全球 + 国内广告 SDK）
@@ -12,6 +12,7 @@
 #  若某个 App 出现异常（白屏、不显示图、登录失败、通知收不到），
 #  先停用本全集、改用主规则 jinx-ad-only.txt，再逐条把被拦域名加白名单。
 # ============================================================
+
 023hysj.com
 1mp.mobi
 247realmedia.com
@@ -193,7 +194,6 @@ ad.eroplay.tech
 ad.ettoday.net
 ad.evozi.com
 ad.flipboard.com
-ad.flurry.com
 ad.funp.com
 ad.funshion.org.cn
 ad.fx168api.com
@@ -434,6 +434,7 @@ admedia.com
 admicro1.vcmedia.vn
 admin.appnext.com
 admixer.co.kr
+admost.com
 admulti.com
 adn-plus.com.cn
 adn.agrantsem.com
@@ -500,6 +501,7 @@ ads-pixiv.net
 ads-proxy-aka.prod.bo.canal.canalplustech.pro
 ads-resources.waze.com
 ads-router-noneu.truecaller.com
+ads-sams.roocdn.com
 ads-sdk-api.ranfenghd.com
 ads-sdk-cn.upltv.com
 ads-sdk.mattel163.com
@@ -570,7 +572,6 @@ ads.feedly.com
 ads.feelingtouch.com
 ads.fetnet.net
 ads.finance.yahoo.com
-ads.flurry.com
 ads.funmora.com
 ads.genieessp.com
 ads.gionee.com
@@ -835,10 +836,7 @@ ajdivotdelbloab24.jio.com
 akstat.io
 ali-ad.a.yximgs.com
 alimama.com
-alog.umeng.com
 alog.umengcloud.com
-alogs.umeng.com
-alogus.umeng.com
 alt-ad.mail.ru
 amanad.adtdp.com
 amillionads.com
@@ -1012,7 +1010,6 @@ bstream.channelcom.tech
 btrace.qq.com
 bu1.duba.com
 bubblesmedia.ru
-bugly.qq.com
 burstnet.com
 buysellads.com
 buzzcity.net
@@ -1077,7 +1074,6 @@ cls.vrvm.com
 cmc.tanx.com
 cms.opendsp.tanx.com
 cms.tanx.com
-cnlogs.umeng.com
 cnlogs.umengcloud.com
 collector.github.com
 collector.xhamster.com
@@ -1154,7 +1150,6 @@ deliveryengine.adswizz.com
 df.tanx.com
 diagnosis.ad.xiaomi.com
 dig.bdurl.net
-disney.my.sentry.io
 dispenser-rtb.sape.ru
 display.ad.daum.net
 displayio.cloud
@@ -1165,13 +1160,13 @@ dl-adx.op-mobile.opera.com
 dmp.adpush.cn
 dollphoin.site
 dotomi.com
+doubleclick.net
 dsp-click.youdao.com
 dsp-impr.youdao.com
 dsp-impr2.youdao.com
 dsp-track-global.zmaticoo.com
 dsp-x.jd.com
 dsp.adfarm1.adition.com
-dsp.ads.umeng.com
 dsp.ali213.net
 dsp.aparat.com
 dsp.brand.sogo.com
@@ -1228,13 +1223,11 @@ featured.perfectionholic.com
 feed-ads.com
 fiksu.com
 fingerhi.net
-firebase-settings.crashlytics.com
 firebaselogging-pa.googleapis.com
 firebaselogging.googleapis.com
 flat-ads.com
 flower-ads.com
 fluentmobile.com
-flurry.com
 flygo.ru
 fnyfeds.com
 focas.jp
@@ -1267,6 +1260,7 @@ go.vrvm.com
 goads2023.com
 good-ads-online.com
 googleadservices.com
+googlesyndication.com
 goshare-fleet-ads.s3.ap-southeast-1.amazonaws.com
 gromore.pangolin-sdk-toutiao.com
 gs.amplitude.com
@@ -1275,7 +1269,6 @@ gts-ads.twistbox.com
 gumgum.com
 gwrtdp-tn690bfadt.tclclouds.com
 h-adashx.ut.ele.me
-h-adashx.ut.taobao.com
 h-adashx.ut.youku.com
 h-adashx4yt.ut.taobao.com
 h5.isnssdk.com
@@ -1334,6 +1327,7 @@ infolinks.com
 ingamesads.gameloft.com
 inmense.site
 inmobi.cn
+inmobi.com
 inmobi.net
 inmobicdn.net
 inmobisdk-a.akamaihd.net
@@ -1544,11 +1538,6 @@ nuyila-nvp.maraz.tech
 nvskydaro.run
 nycp-hlb.dvgtm.akadns.net
 nzme-ads.co.nz
-o207216.ingest.sentry.io
-o207216.ingest.us.sentry.io
-o33249.ingest.sentry.io
-o33249.ingest.us.sentry.io
-o4504926511693824.ingest.sentry.io
 ob.leap.app
 oconner.biz
 octillion.tv
@@ -1638,7 +1627,6 @@ pixon.ads-pixiv.net
 playgap.b-cdn.net
 playhaven.com
 playwire.com
-plbslog.umeng.com
 plugin.mediavoice.com
 pob-mob2.websearchbrowser.com
 polymorphicads.jp
@@ -1955,12 +1943,10 @@ uapi.ads.heytapmobi.com
 uapi.ads.oppomobile.com
 ucads.ucweb.com
 uibjh29vqc.com
-ulogs.umeng.com
 ulogs.umengcloud.com
 ultraadserver.com
 umbel.com
 unityads.unity3d.com
-update.crashlytics.com
 us.adserver.yahoo.com
 usekahuna.com
 user.ad-locus.com
