@@ -317,6 +317,33 @@ def main() -> int:
 """ + "".join(d + "\n" for d in telemetry)
         outputs[ROOT / "jinx-telemetry.txt"] = tele_txt
 
+    # 合并全集：主规则 + 国内加强 + 激励广告 + 统计埋点，一个订阅链接全包
+    reward: list[str] = []
+    reward_file = ROOT / "jinx-reward-ads.txt"
+    if reward_file.exists():
+        for line in reward_file.read_text(encoding="utf-8").splitlines():
+            d = line.strip().lower()
+            if valid(d):
+                reward.append(d)
+    all_domains = sorted(set(block) | set(extra or []) | set(telemetry or []) | set(reward))
+    all_txt = f"""# ============================================================
+#  Jinx 合并全集：广告 + 国内加强 + 激励广告 + 统计埋点（All-in-One）
+#  更新 {DATE_PLACEHOLDER} ｜ {len(all_domains)} 条
+# ------------------------------------------------------------
+#  这是一个文件合并了下面几份清单，只想用一条订阅就填本地址：
+#   · jinx-ad-only.txt     主广告规则（全球 + 国内广告 SDK）
+#   · jinx-cn-extra.txt    国内长尾广告域名
+#   · jinx-reward-ads.txt   穿山甲/巨量激励广告接口
+#   · jinx-telemetry.txt   统计 / 埋点 / 崩溃上报
+#
+#  注意：订阅本全集后，不要再重复订阅上面任意单份，避免条数翻倍。
+#  若某个 App 出现异常（白屏、不显示图、登录失败、通知收不到），
+#  先停用本全集、改用主规则 jinx-ad-only.txt，再逐条把被拦域名加白名单。
+# ============================================================
+
+""" + "".join(d + "\n" for d in all_domains)
+    outputs[ROOT / "jinx-all.txt"] = all_txt
+
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d")
     changed = []
     for path, body in outputs.items():

@@ -18,9 +18,26 @@ jinx-allowlist.txt                   功能保护白名单（35 条，本地按�
 jinx-cn-extra.txt                    可选加强：国内 App 广告长尾域名（约 930 条）
 jinx-reward-ads.txt                  可选：穿山甲/巨量激励广告专项（10 条，静态）
 jinx-telemetry.txt                   可选：统计/埋点/崩溃上报（236 条，独立开关）
+jinx-all.txt                         合并全集（上面四份合并，一条订阅全包）
 ```
 
 ## 订阅地址
+
+**一条链接全包（推荐，只填这个）**：广告 + 国内加强 + 激励广告 + 统计埋点，合并在一个文件里。
+
+```
+https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-all.txt
+```
+
+raw 慢可换 jsDelivr：
+
+```
+https://cdn.jsdelivr.net/gh/303776598-cloud/jinx-rules@main/jinx-all.txt
+```
+
+> 订阅 `jinx-all.txt` 后，不要再重复订阅下面任意单份，避免条数翻倍。
+
+想分开控制，再按需加单份：
 
 主规则（只拦广告，最稳）：
 
@@ -28,7 +45,7 @@ jinx-telemetry.txt                   可选：统计/埋点/崩溃上报（236 �
 https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-ad-only.txt
 ```
 
-可选加强，按需再加一条订阅：
+可选加强：
 
 ```
 https://raw.githubusercontent.com/303776598-cloud/jinx-rules/main/jinx-cn-extra.txt
