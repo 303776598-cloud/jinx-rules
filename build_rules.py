@@ -22,7 +22,15 @@ from pathlib import Path
 SRC = {
     "world": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt",
     "cn": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/ChineseFilter/sections/adservers.txt",
+    # 可选加强源：anti-AD 的纯域名清单（国内 App 广告覆盖更全）
+    "extra": "https://anti-ad.net/domains.txt",
 }
+
+# 加强源里只保留名字带广告标识的域名，避免把统计/业务域名一起拦掉
+EXTRA_MARKER = re.compile(
+    r"(^|[.-])(ad|ads|adv|adx|adserver|adserve|adapi|adpush|adspot|adbot|adsdk|adn|"
+    r"dsp|rtb|gdt|tanx|mobads|pangle|impdsp|adkwai|csj|gromore|beizi|mintegral)([.-]|$)"
+)
 
 ROOT = Path(__file__).resolve().parent
 DATE_PLACEHOLDER = "__BUILD_DATE__"
@@ -82,6 +90,8 @@ LITE = [
 
 ALLOWLIST = """
 apple.com icloud.com mzstatic.com weixin.qq.com wechat.com alipay.com unionpay.com
+itunes.apple.com apps.apple.com iosapps.itunes.apple.com bag.itunes.apple.com
+amp-api.apps.apple.com appstore.com cdn-apple.com aaplimg.com apple-dns.net
 alicdn.com hdslb.com bilivideo.com pstatp.com douyinpic.com jd.com tmall.com amap.com
 12306.cn icbc.com.cn abchina.com cmbchina.com paypal.com stripe.com wx.qq.com qpic.cn
 qlogo.cn myqcloud.com volces.com bdstatic.com
@@ -181,6 +191,24 @@ def main() -> int:
     allow = [d for d in dict.fromkeys(ALLOWLIST)
              if not any(b == d or b.endswith("." + d) for b in block)]
 
+    # 可选加强源：拿不到就跳过，绝不影响主规则生成
+    extra: list[str] | None = None
+    try:
+        raw_extra = fetch(SRC["extra"]).splitlines()
+        cand = []
+        for line in raw_extra:
+            d = line.strip().lower()
+            if not d or d.startswith("#") or d.startswith("!") or " " in d:
+                continue
+            cand.append(d)
+        picked = sorted({d for d in cand
+                         if valid(d) and EXTRA_MARKER.search(d) and d not in set(block)})
+        extra = picked if len(picked) >= 200 else None
+        if extra is None:
+            print(f"加强源条数异常（{len(picked)}），本次跳过加强清单。", file=sys.stderr)
+    except SystemExit:
+        print("加强源拉取失败，本次跳过加强清单。", file=sys.stderr)
+
     full = header(len(block), "Jinx 第三方规则：只拦广告（Ad-Only）",
                   "数据来源：AdGuard MobileFilter / ChineseFilter 广告域名段，清洗重制，遵循 GPLv3。")
     full += "# ------------------------------------------------------------\n# 一、全球广告网络与移动广告 SDK\n# ------------------------------------------------------------\n"
@@ -223,6 +251,22 @@ def main() -> int:
         ROOT / "jinx-ad-only-hosts.txt": hosts,
         ROOT / "jinx-allowlist.txt": allow_txt,
     }
+
+    if extra is not None:
+        extra_txt = f"""# ============================================================
+#  Jinx 可选加强清单：国内 App 广告域名（anti-AD 筛选）
+#  更新 {DATE_PLACEHOLDER} ｜ {len(extra)} 条
+# ------------------------------------------------------------
+#  主规则 jinx-ad-only.txt 覆盖不到的长尾国内广告域名，从 anti-AD
+#  （112k 域名）里筛「名字带广告标识」的挑出来，不含统计/业务域名。
+#
+#  用法：单独加一条订阅。装上后广告更少，但个别 App 若出现异常
+#        （白屏、图片不显示、登录失败），把它被拦的域名加进白名单即可。
+#  不想承担风险就别订阅它，主规则照常工作。
+# ============================================================
+
+""" + "".join(d + "\n" for d in extra)
+        outputs[ROOT / "jinx-cn-extra.txt"] = extra_txt
 
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d")
     changed = []
