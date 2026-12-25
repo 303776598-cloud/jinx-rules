@@ -24,7 +24,14 @@ SRC = {
     "cn": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/ChineseFilter/sections/adservers.txt",
     # 可选加强源：anti-AD 的纯域名清单（国内 App 广告覆盖更全）
     "extra": "https://anti-ad.net/domains.txt",
+    # 可选统计/埋点源：Geosite 分类 telemetry 清单
+    "telemetry": "https://raw.githubusercontent.com/GameXG/Geosite2Surge/main/data/category-telemetry",
 }
+
+# 推送 / 深链 / 归因 SDK：拦了会断通知、断跳转，不进统计清单
+TELEMETRY_DROP = ("onesignal", "pushwoosh", "airship", "getui", "jpush", "hms", "branch.io",
+                  "appsflyer", "adjust.com", "singular", "kochava", "braze", "appboy",
+                  "moengage", "iterable", "adeven")
 
 # 加强源里只保留名字带广告标识的域名，避免把统计/业务域名一起拦掉
 EXTRA_MARKER = re.compile(
@@ -209,6 +216,27 @@ def main() -> int:
     except SystemExit:
         print("加强源拉取失败，本次跳过加强清单。", file=sys.stderr)
 
+    # 可选统计/埋点源：同样允许拉取失败而不影响主规则
+    telemetry: list[str] | None = None
+    try:
+        tele_src = fetch(SRC["telemetry"]).splitlines()
+        t = set()
+        for line in tele_src:
+            m = re.match(r"^DOMAIN(?:-SUFFIX)?,([a-z0-9.-]+)", line.strip())
+            if not m:
+                continue
+            d = m.group(1).lower()
+            if not valid(d) or any(d == a or d.endswith("." + a) for a in ALLOWLIST):
+                continue
+            if any(x in d for x in TELEMETRY_DROP):
+                continue
+            t.add(d)
+        telemetry = sorted(t) if len(t) >= 100 else None
+        if telemetry is None:
+            print(f"统计源条数异常（{len(t)}），本次跳过统计清单。", file=sys.stderr)
+    except SystemExit:
+        print("统计源拉取失败，本次跳过统计清单。", file=sys.stderr)
+
     full = header(len(block), "Jinx 第三方规则：只拦广告（Ad-Only）",
                   "数据来源：AdGuard MobileFilter / ChineseFilter 广告域名段，清洗重制，遵循 GPLv3。")
     full += "# ------------------------------------------------------------\n# 一、全球广告网络与移动广告 SDK\n# ------------------------------------------------------------\n"
@@ -267,6 +295,23 @@ def main() -> int:
 
 """ + "".join(d + "\n" for d in extra)
         outputs[ROOT / "jinx-cn-extra.txt"] = extra_txt
+
+    if telemetry is not None:
+        tele_txt = f"""# ============================================================
+#  Jinx 可选加强清单：统计 / 埋点 / 崩溃上报（Telemetry）
+#  更新 {DATE_PLACEHOLDER} ｜ {len(telemetry)} 条
+# ------------------------------------------------------------
+#  与广告规则分开订阅：这里拦的是「使用统计、行为上报、崩溃日志」，
+#  不是广告。拦截后不影响打开 App，但会：
+#   · 停止向 SDK 上报使用数据；
+#   · 部分 App 的崩溃上报 / 内测反馈功能失效（一般用户无感）。
+#
+#  已刻意排除：推送 SDK、深链跳转、归因平台（拦了会断通知、断分享）。
+#  个别 App 若出现异常（计数错乱、客服反馈通道失效），把被拦域名加白名单。
+# ============================================================
+
+""" + "".join(d + "\n" for d in telemetry)
+        outputs[ROOT / "jinx-telemetry.txt"] = tele_txt
 
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d")
     changed = []
