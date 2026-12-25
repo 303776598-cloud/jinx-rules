@@ -33,6 +33,9 @@ TELEMETRY_DROP = ("onesignal", "pushwoosh", "airship", "getui", "jpush", "hms", 
                   "appsflyer", "adjust.com", "singular", "kochava", "braze", "appboy",
                   "moengage", "iterable", "adeven")
 
+# 手工补充的国内埋点/统计域名（上游分类清单未覆盖），已确认非广告、非推送、非主功能
+TELEMETRY_EXTRA = ["mon.zijieapi.com", "dig.bdurl.net"]
+
 # 加强源里只保留名字带广告标识的域名，避免把统计/业务域名一起拦掉
 EXTRA_MARKER = re.compile(
     r"(^|[.-])(ad|ads|adv|adx|adserver|adserve|adapi|adpush|adspot|adbot|adsdk|adn|"
@@ -231,6 +234,7 @@ def main() -> int:
             if any(x in d for x in TELEMETRY_DROP):
                 continue
             t.add(d)
+        t.update(TELEMETRY_EXTRA)
         telemetry = sorted(t) if len(t) >= 100 else None
         if telemetry is None:
             print(f"统计源条数异常（{len(t)}），本次跳过统计清单。", file=sys.stderr)
