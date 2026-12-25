@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 第三方规则：只拦广告（Ad-Only）
-#  版本 v1.0 ｜ 更新 2026-12-24 ｜ 规则 874 条
+#  版本 v1.0 ｜ 更新 2026-12-26 ｜ 规则 893 条
 # ------------------------------------------------------------
 #  设计目标
 #   1. 只拦「第三方广告投放」域名：开屏、插屏、激励视频、信息流广告、Banner；
@@ -32,6 +32,7 @@ aatkit.com
 abnad.net
 abroad-ad.kingsoft-office-service.com
 acdn.newshuntads.com
+acobt.tech
 ad-api.ehawk.com
 ad-api.maxnapps.com
 ad-api.revoaidapp.com
@@ -40,6 +41,9 @@ ad-channel.wikawika.xyz
 ad-creatives-public.commondatastorage.googleapis.com
 ad-ettoday.cdn.hinet.net
 ad-files.classting.com
+ad-host-backup-america.oss-us-west-1.aliyuncs.com
+ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 ad-splash-tracking.hktvmall.com
 ad-splash.hktvmall.com
 ad.admitad.com
@@ -379,11 +383,13 @@ chango.com
 chartboost.com
 chartboosts.com
 chavoads.com
+cizaa.tech
 cl-ad.x-flow.app
 client.midosoo.com
 clk.taptica.com
 cls.vrvm.com
 common.duapps.com
+companinons.site
 config.inmobi.com
 config.tremorhub.com
 configuration.ttpsdk.info
@@ -391,6 +397,7 @@ configure.rayjump.com
 consent.easybrain.com
 contextualadv.com
 cpactions.com
+cpmmax.site
 cpmstar.com
 crispadvertising.com
 criteo.com
@@ -404,6 +411,7 @@ crosspromotion.weplayer.cc
 cs02-pps-drcn.dbankcdn.com
 ctl.buyt.in
 ctv-ads.api.leiniao.com
+d10sbd116h2zht.cloudfront.net
 d19xf4taj229i8.cloudfront.net
 d1tru86qrby720.cloudfront.net
 d239g0z67jcted.cloudfront.net
@@ -419,6 +427,7 @@ datafinder-beacon.starii-rover.com
 datk.bridgeoos.com
 deapi.sooplive.com
 debojuagug1sf.cloudfront.net
+deepads.ru
 delivery-cdn-cf.adswizz.com
 deliveryengine.adswizz.com
 displayio.cloud
@@ -476,6 +485,7 @@ gwrtdp-tn690bfadt.tclclouds.com
 h5.isnssdk.com
 hb.rayjump.com
 hellay.net
+hely.tech
 holder.com.ua
 hotapi-va.isnssdk.com
 houseads.ttpsdk.info
@@ -564,6 +574,7 @@ mgage.com
 mi.gdt.qq.com
 mimicromax.com
 mintegral.com
+miskyc.tech
 mixadvert.com
 mo.freeindoapp.com
 moatads.com.edgekey.net
@@ -631,6 +642,8 @@ octillion.tv
 offerwall-adnative.com
 offerwall.yandex.net
 ogads-pa.clients6.google.com
+okvmm.tech
+onegg.site
 onlineapi.youappi.com
 ontontors.com
 open.e.kuaishou.cn
@@ -660,6 +673,7 @@ partnerearning.com
 pasta.esfile.duapps.com
 pavirobe.run
 pavoshare.com
+pckqac.tech
 perf-events.cloud.unity3d.com
 pflexads.com
 pgdt.gtimg.cn
@@ -738,6 +752,7 @@ search.adcaffe.com
 servebom.com
 servedby.o2.co.uk
 service-ad-image-ga.prd.pluto.tv
+service-ads-api.tver.jp
 setting.rayjump.com
 shareasale.com
 sharethrough.com
@@ -762,6 +777,7 @@ ssp-ad.momento.dev
 ssp.mediation.trnox.com
 ssp.otm-r.com
 sspapi-prd.samsungrs.com
+stamye.tech
 startappservice.com
 startup-mobile.ap.yandex-net.ru
 startup.mobile.webvisor.com
@@ -772,6 +788,7 @@ static.jampp.com
 static.terratraf.com
 static.timetreeads.com
 stream.spongead.com
+successwe.site
 sumatoad.com
 supersonicads-a.akamaihd.net
 supersonicads.com
@@ -812,6 +829,7 @@ tnc16-useast1a.isnssdk.com
 tnkfactory.com
 togothermany.com
 tonefuse.com
+topnotchs.tech
 toponadss.com
 tpbid.com
 tr.acobt.tech
@@ -822,6 +840,7 @@ tradplusad.com
 trafmag.com
 traktum.com
 trc.taboola.com
+trk.appleads.ru
 trk.glispa.com
 ts166.net
 tubemogul.com

@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 合并全集：广告 + 国内加强 + 激励广告 + 统计埋点（All-in-One）
-#  更新 2026-12-25 ｜ 2031 条
+#  更新 2026-12-26 ｜ 2050 条
 # ------------------------------------------------------------
 #  这是一个文件合并了下面几份清单，只想用一条订阅就填本地址：
 #   · jinx-ad-only.txt     主广告规则（全球 + 国内广告 SDK）
@@ -35,6 +35,7 @@ abroad-ad.kingsoft-office-service.com
 ac-ebis.usen-ad.com
 acdn.newshuntads.com
 ace-adserver.com
+acobt.tech
 acv.mira-dsp.com
 ad-1258444056.cos.accelerate.myqcloud.com
 ad-a8.www.zeiri4.com
@@ -79,6 +80,9 @@ ad-files.4pyun.com
 ad-files.classting.com
 ad-flow.com
 ad-g.doubleclick.net
+ad-host-backup-america.oss-us-west-1.aliyuncs.com
+ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 ad-locus.com
 ad-log.dable.io
 ad-m.asia
@@ -1062,6 +1066,7 @@ chartboost.com
 chartboosts.com
 chavoads.com
 city-ads.de
+cizaa.tech
 ck.ads.oppomobile.com
 cl-ad.x-flow.app
 click.tanx.com
@@ -1078,6 +1083,7 @@ cnlogs.umengcloud.com
 collector.github.com
 collector.xhamster.com
 common.duapps.com
+companinons.site
 config.inmobi.com
 config.tremorhub.com
 configuration.ttpsdk.info
@@ -1089,6 +1095,7 @@ copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 counter.yandex.ru
 cpactions.com
+cpmmax.site
 cpmstar.com
 cpro.baidu.com
 cpv-adv.ggytc.com
@@ -1110,6 +1117,7 @@ cs02-pps-drcn.dbankcdn.com
 ctl.buyt.in
 ctv-ads.api.leiniao.com
 d.gdt.qq.com
+d10sbd116h2zht.cloudfront.net
 d19xf4taj229i8.cloudfront.net
 d1tru86qrby720.cloudfront.net
 d239g0z67jcted.cloudfront.net
@@ -1145,6 +1153,7 @@ dc.services.visualstudio.com
 de.ad.gameley.com
 deapi.sooplive.com
 debojuagug1sf.cloudfront.net
+deepads.ru
 delivery-cdn-cf.adswizz.com
 deliveryengine.adswizz.com
 df.tanx.com
@@ -1274,6 +1283,7 @@ h-adashx4yt.ut.taobao.com
 h5.isnssdk.com
 hb.rayjump.com
 hellay.net
+hely.tech
 holder.com.ua
 hotapi-va.isnssdk.com
 houseads.ttpsdk.info
@@ -1455,6 +1465,7 @@ mgage.com
 mi.gdt.qq.com
 mimicromax.com
 mintegral.com
+miskyc.tech
 mixadvert.com
 mmstat.com
 mng-ads.com
@@ -1545,7 +1556,9 @@ offerwall-adnative.com
 offerwall.yandex.net
 offline-adv.oray.com
 ogads-pa.clients6.google.com
+okvmm.tech
 omni-ads.com
+onegg.site
 onlineapi.youappi.com
 ontontors.com
 ope.tanx.com
@@ -1608,6 +1621,7 @@ pavirobe.run
 pavoshare.com
 paypalbeacon.com
 pc-ads.com
+pckqac.tech
 pcookie.tanx.com
 pei-ads.playboy.com
 perf-events.cloud.unity3d.com
@@ -1773,6 +1787,7 @@ servebom.com
 servedby.o2.co.uk
 service-ad-image-ga-weighted.prd.pluto.tv
 service-ad-image-ga.prd.pluto.tv
+service-ads-api.tver.jp
 service.ad.adesk.com
 service.ad.duomi.com
 setting.rayjump.com
@@ -1819,6 +1834,7 @@ ssp.mediation.trnox.com
 ssp.otm-r.com
 sspapi-prd.samsungrs.com
 sspservice.ad-survey.com
+stamye.tech
 startappservice.com
 startup-mobile.ap.yandex-net.ru
 startup.mobile.webvisor.com
@@ -1843,6 +1859,7 @@ stats.vk-portal.net
 stg-data.ads.heytapmobi.com
 storage-ad.com
 stream.spongead.com
+successwe.site
 sumatoad.com
 supersonicads-a.akamaihd.net
 supersonicads.com
@@ -1903,6 +1920,7 @@ tnc16-useast1a.isnssdk.com
 tnkfactory.com
 togothermany.com
 tonefuse.com
+topnotchs.tech
 toponadss.com
 torimochi-ad.net
 toruk.tanx.com
@@ -1926,6 +1944,7 @@ trafmag.com
 traktum.com
 trc.taboola.com
 trk.a-dsp.com
+trk.appleads.ru
 trk.glispa.com
 ts166.net
 tubemogul.com
