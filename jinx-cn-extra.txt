@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 可选加强清单：国内 App 广告域名（anti-AD 筛选）
-#  更新 2026-12-25 ｜ 932 条
+#  更新 2026-12-27 ｜ 933 条
 # ------------------------------------------------------------
 #  主规则 jinx-ad-only.txt 覆盖不到的长尾国内广告域名，从 anti-AD
 #  （112k 域名）里筛「名字带广告标识」的挑出来，不含统计/业务域名。
@@ -692,6 +692,7 @@ events.ads.vungle.com
 ex.tanx.com
 fam-ad.com
 feed-ads.com
+fidia-ads.com
 flat-ads.com
 flower-ads.com
 frivol-ads.com

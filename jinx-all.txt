@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 合并全集：广告 + 国内加强 + 激励广告 + 统计埋点（All-in-One）
-#  更新 2026-12-26 ｜ 2050 条
+#  更新 2026-12-27 ｜ 2051 条
 # ------------------------------------------------------------
 #  这是一个文件合并了下面几份清单，只想用一条订阅就填本地址：
 #   · jinx-ad-only.txt     主广告规则（全球 + 国内广告 SDK）
@@ -1230,6 +1230,7 @@ fancydsp.com
 fclog.baidu.com
 featured.perfectionholic.com
 feed-ads.com
+fidia-ads.com
 fiksu.com
 fingerhi.net
 firebaselogging-pa.googleapis.com
