@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 第三方规则：只拦广告（Ad-Only）
-#  版本 v1.0 ｜ 更新 2026-12-26 ｜ 规则 893 条
+#  版本 v1.0 ｜ 更新 2026-12-30 ｜ 规则 898 条
 # ------------------------------------------------------------
 #  设计目标
 #   1. 只拦「第三方广告投放」域名：开屏、插屏、激励视频、信息流广告、Banner；
@@ -242,6 +242,7 @@ adx-open-service.youku.com
 adx-os.bridgeoos.com
 adx-sg-req.bridgeoos.com
 adx-tk.rayjump.com
+adx.frumdle.com
 adxcorp.kr
 adz.mobi
 adzerk.net
@@ -732,6 +733,7 @@ rqmob.com
 rtapi.abbi.io
 rtb.appbid.com
 rtb.nefta.app
+rtbai.com
 rtblab.net
 rugfrfji.win
 s-adx.op-mobile.opera.com
@@ -776,6 +778,8 @@ sscefsol.com
 ssp-ad.momento.dev
 ssp.mediation.trnox.com
 ssp.otm-r.com
+ssp.taxsdk.com
+ssp.taxsdkgo.com
 sspapi-prd.samsungrs.com
 stamye.tech
 startappservice.com
@@ -807,6 +811,7 @@ tapsense.com
 tapstat.ru
 tapulsads.ru
 targetspot.com
+taxssp.com
 tbiwtech.com
 tc.qzwxrtyk.com
 tccbanner.com

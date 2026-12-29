@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 合并全集：广告 + 国内加强 + 激励广告 + 统计埋点（All-in-One）
-#  更新 2026-12-27 ｜ 2051 条
+#  更新 2026-12-30 ｜ 2082 条
 # ------------------------------------------------------------
 #  这是一个文件合并了下面几份清单，只想用一条订阅就填本地址：
 #   · jinx-ad-only.txt     主广告规则（全球 + 国内广告 SDK）
@@ -284,6 +284,7 @@ ad.mojisead.co.kr
 ad.molitv.cn
 ad.mox.tv
 ad.naver.com
+ad.nbxskeji.com
 ad.netmedia.hu
 ad.netowl.jp
 ad.nettvservices.com
@@ -810,6 +811,7 @@ adx.chip.de
 adx.com.ru
 adx.dlads.cn
 adx.doumpaq.com
+adx.frumdle.com
 adx.fulcrum.com.fj
 adx.g.doubleclick.net
 adx.hupu.com
@@ -847,12 +849,14 @@ amillionads.com
 amobee.com
 an.facebook.com
 analytics-adv.ozon.ru
+analytics-sg.tiktok.com
 analytics-stage.wildberries.ru
 analytics.163.com
 analytics.ad.daum.net
 analytics.cloud.unity3d.com
 analytics.mobile.yandex.net
 analytics.pangle-ads.com
+analytics.tiktok.com
 analytics.vpc.duolingo.com
 analytics.wildberries.ru
 androidsdk.ads.mp.mydas.mobi
@@ -916,6 +920,7 @@ appbaqend.com
 appclick.net
 appgiftwall.oss-us-west-1.aliyuncs.com
 appgw.inmobi.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applifier.com
@@ -973,6 +978,7 @@ bcfads.com
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
 bdapi.ads.oppomobile.com
+bdlog.tanx.com
 beacon.cdn.qq.com
 beacon.qq.com
 beacon.sina.com.cn
@@ -1014,6 +1020,7 @@ bstream.channelcom.tech
 btrace.qq.com
 bu1.duba.com
 bubblesmedia.ru
+bugsnag.com
 burstnet.com
 buysellads.com
 buzzcity.net
@@ -1026,6 +1033,7 @@ c.vrvm.com
 c2.gdt.qq.com
 c2i.startappnetwork.com
 c2s.startappnetwork.com
+c3.gdt.qq.com
 c8.net.ua
 cad.youku.com
 cafe-latte.myshoplus.com
@@ -1140,6 +1148,7 @@ data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
 dataf.ads.oppomobile.com
 datafinder-beacon.starii-rover.com
+datayi.cn
 datk.bridgeoos.com
 dc-conf-o.api.leiniao.com
 dc-conf-t.api.leiniao.com
@@ -1148,7 +1157,6 @@ dc-t.api.leiniao.com
 dc-uo.api.leiniao.com
 dc-ut.api.leiniao.com
 dc.ads.linkedin.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 de.ad.gameley.com
 deapi.sooplive.com
@@ -1242,6 +1250,7 @@ flygo.ru
 fnyfeds.com
 focas.jp
 freewheel-jitt.sanoma.fi
+freshmarketer.com
 friendlyduck.com
 frivol-ads.com
 frontier100-toutiao-lf.fqnovel.com
@@ -1260,7 +1269,10 @@ gdn.bigfishgames.com
 gdt.qq.com
 geegad.com
 geoloc.yospace.com
+getsentry.com
 ggbond.peaksite.tech
+gio.ren
+giocdn.com
 glance.inmobi.com
 global.appnext.com
 globalapi.ad.xiaomi.com
@@ -1273,6 +1285,9 @@ googleadservices.com
 googlesyndication.com
 goshare-fleet-ads.s3.ap-southeast-1.amazonaws.com
 gromore.pangolin-sdk-toutiao.com
+growin.cn
+growingio.cn
+growingio.com
 gs.amplitude.com
 gs.eu.amplitude.com
 gts-ads.twistbox.com
@@ -1287,6 +1302,7 @@ hellay.net
 hely.tech
 holder.com.ua
 hotapi-va.isnssdk.com
+hotjar.com
 houseads.ttpsdk.info
 hp.smiler-ad.com
 htrace.wetvinfo.com
@@ -1329,7 +1345,6 @@ imp.ad.xelements.cn
 impact-ad.jp
 impbid.com
 impdsp.meituan.com
-in.applicationinsights.azure.com
 inapps.af-sdk.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
@@ -1384,7 +1399,6 @@ lf3-ad-union-sdk.pglstatp-toutiao.com
 lf6-ad-union-sdk.pglstatp-toutiao.com
 liftoff-creatives.io
 liftoff.io
-live.applicationinsights.azure.com
 live.hyprmx.com
 log-ads.r7.com
 log-sdk.gifshow.com
@@ -1412,6 +1426,7 @@ look.kfiopkln.com
 loyalnost-adv.ozon.ru
 lstat.youku.com
 luckyforworlds.com
+luckyorange.com
 lxqcgj.com
 m-adash.m.taobao.com
 m-rtb.com
@@ -1502,6 +1517,7 @@ monitor.music.qq.com
 monitor.uu.qq.com
 mopub-win-us-east.bksn.se
 mossru.com
+mouseflow.com
 msg.ettoday.net
 mtag.mman.kr
 mtburn.jp
@@ -1732,6 +1748,7 @@ rtb.julang.taobao.com
 rtb.nefta.app
 rtb.prod.carbonatixaudio.com
 rtb.voiceads.cn
+rtbai.com
 rtblab.net
 rtlog3-applog-hl.fqnovel.com
 rtlog3-applog.fqnovel.com
@@ -1749,6 +1766,7 @@ saymedia.com
 sbeacon.sina.com.cn
 sc.smardroid.com
 screen.buzzvil.com
+sdk-adx.shanghailingye.cn
 sdk-api.kidoz.net
 sdk-config.tanx.com
 sdk.ad.smaato.net
@@ -1765,10 +1783,16 @@ se.rfvtgbyhn.com
 search.adcaffe.com
 search.anonymous.ads.brave.com
 secure.dsp.com
+segment.com
+segment.io
+segmenthub.com
+segmentify.com
 sensible-ads.com
+sentry-cdn.com
 sentry-ng.g.smailru.net
 sentry.d.mi.com
 sentry.d.xiaomi.net
+sentry.dev
 sentry.dev-my.com
 sentry.dev-my.games
 sentry.hetzner.company
@@ -1833,6 +1857,8 @@ ssp.ad.xiaomi.com
 ssp.adpush.cn
 ssp.mediation.trnox.com
 ssp.otm-r.com
+ssp.taxsdk.com
+ssp.taxsdkgo.com
 sspapi-prd.samsungrs.com
 sspservice.ad-survey.com
 stamye.tech
@@ -1857,6 +1883,8 @@ stats.music.xiaomi.com
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
+stats.wordpress.com
+stats.wp.com
 stg-data.ads.heytapmobi.com
 storage-ad.com
 stream.spongead.com
@@ -1892,6 +1920,7 @@ tapstat.ru
 tapulsads.ru
 target.ads.jihuoniao.com
 targetspot.com
+taxssp.com
 tbiwtech.com
 tc.qzwxrtyk.com
 tccbanner.com
@@ -1967,6 +1996,7 @@ ulogs.umengcloud.com
 ultraadserver.com
 umbel.com
 unityads.unity3d.com
+uqcdn-ad.com
 us.adserver.yahoo.com
 usekahuna.com
 user.ad-locus.com
@@ -1985,6 +2015,7 @@ v3-ad.ixigua.com
 v3-ad.video.yximgs.com
 v3-dc-ad.ixigua.com
 v3.gdt.qq.com
+v3mi.gdt.qq.com
 v6-ad.ixigua.com
 v6-adashx.ut.cainiao.com
 v6-adashx.ut.ele.me

@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 可选加强清单：统计 / 埋点 / 崩溃上报（Telemetry）
-#  更新 2026-12-25 ｜ 221 条
+#  更新 2026-12-30 ｜ 241 条
 # ------------------------------------------------------------
 #  与广告规则分开订阅：这里拦的是「使用统计、行为上报、崩溃日志」，
 #  不是广告。拦截后不影响打开 App，但会：
@@ -29,10 +29,12 @@ adobestats.io
 adsh.m.taobao.com
 akstat.io
 alog.umengcloud.com
+analytics-sg.tiktok.com
 analytics-stage.wildberries.ru
 analytics.163.com
 analytics.cloud.unity3d.com
 analytics.mobile.yandex.net
+analytics.tiktok.com
 analytics.vpc.duolingo.com
 analytics.wildberries.ru
 api-secure.amplitude.com
@@ -43,6 +45,7 @@ api.amplitude.com
 api.eu.amplitude.com
 api2.amplitude.com
 apilog-web.acfun.cn
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applogcdn.com
@@ -64,6 +67,7 @@ browser-intake-datadoghq.com
 browser.events.data.msn.cn
 browser.events.data.msn.com
 btrace.qq.com
+bugsnag.com
 c-adash.m.taobao.com
 cafe.github.com
 cdn.amplitude.com
@@ -86,13 +90,13 @@ data.mistat.india.xiaomi.com
 data.mistat.intl.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
+datayi.cn
 dc-conf-o.api.leiniao.com
 dc-conf-t.api.leiniao.com
 dc-o.api.leiniao.com
 dc-t.api.leiniao.com
 dc-uo.api.leiniao.com
 dc-ut.api.leiniao.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 dig.bdurl.net
 e.stat.ykimg.com
@@ -103,20 +107,26 @@ extlog.snssdk.com
 fclog.baidu.com
 firebaselogging-pa.googleapis.com
 firebaselogging.googleapis.com
+freshmarketer.com
+getsentry.com
+gio.ren
+giocdn.com
+growin.cn
+growingio.cn
+growingio.com
 gs.amplitude.com
 gs.eu.amplitude.com
 h-adashx.ut.ele.me
 h-adashx.ut.youku.com
 h-adashx4yt.ut.taobao.com
+hotjar.com
 htrace.wetvinfo.com
 ifacelog.iqiyi.com
-in.applicationinsights.azure.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
 insights-collector.gog.com
 lab.amplitude.com
 lab.eu.amplitude.com
-live.applicationinsights.azure.com
 log-sdk.gifshow.com
 log-upload-os.hoyoverse.com
 log-upload.mihoyo.com
@@ -135,6 +145,7 @@ log5-applog.fqnovel.com
 logger.qmai.cn
 logupdate.avlyun.sec.miui.com
 lstat.youku.com
+luckyorange.com
 m-adash.m.taobao.com
 marketplace-sentry.wb.ru
 mbdlog.iqiyi.com
@@ -154,6 +165,7 @@ mmstat.com
 mon.zijieapi.com
 monitor.music.qq.com
 monitor.uu.qq.com
+mouseflow.com
 mtrace.qq.com
 nelreports.net
 p-log.ykimg.com
@@ -177,9 +189,15 @@ rtlog5-applog-hl.fqnovel.com
 rtlog5-applog.fqnovel.com
 s-adashx.ut.youku.com
 sbeacon.sina.com.cn
+segment.com
+segment.io
+segmenthub.com
+segmentify.com
+sentry-cdn.com
 sentry-ng.g.smailru.net
 sentry.d.mi.com
 sentry.d.xiaomi.net
+sentry.dev
 sentry.dev-my.com
 sentry.dev-my.games
 sentry.hetzner.company
@@ -212,6 +230,8 @@ stats.music.xiaomi.com
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
+stats.wordpress.com
+stats.wp.com
 telemetry.microsoft.com
 tpstelemetry.tencent.com
 trace.qq.com

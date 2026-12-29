@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 可选加强清单：国内 App 广告域名（anti-AD 筛选）
-#  更新 2026-12-27 ｜ 933 条
+#  更新 2026-12-30 ｜ 939 条
 # ------------------------------------------------------------
 #  主规则 jinx-ad-only.txt 覆盖不到的长尾国内广告域名，从 anti-AD
 #  （112k 域名）里筛「名字带广告标识」的挑出来，不含统计/业务域名。
@@ -235,6 +235,7 @@ ad.moe.video
 ad.molitv.cn
 ad.mox.tv
 ad.naver.com
+ad.nbxskeji.com
 ad.netmedia.hu
 ad.netowl.jp
 ad.nettvservices.com
@@ -609,6 +610,7 @@ b2-data.ads.heytapmobi.com
 baidu.dsp.tansuotv.com
 bbm-ad-stack-production.up.railway.app
 bdapi.ads.oppomobile.com
+bdlog.tanx.com
 beginners-adv.ozon.ru
 beizi.biz
 benefit-ads.com
@@ -621,6 +623,7 @@ bs-adserver.b-cdn.net
 c.adx.2345.com
 c.gdt.qq.com
 c2.gdt.qq.com
+c3.gdt.qq.com
 canvas-cdn.gdt.qq.com
 canvas.gdt.qq.com
 cash-ads.com
@@ -837,6 +840,7 @@ rtb.com.ru
 rtb.prod.carbonatixaudio.com
 rtb.voiceads.cn
 s.ads.sohu.com
+sdk-adx.shanghailingye.cn
 sdk-config.tanx.com
 sdk.ad.smaato.net
 sdk.adx.adwangmai.com
@@ -896,6 +900,7 @@ tz-dsp.com
 uapi-ads.vivo.com.cn
 uapi.ads.heytapmobi.com
 uapi.ads.oppomobile.com
+uqcdn-ad.com
 us.adserver.yahoo.com
 user.ad-locus.com
 ust-ad.com
@@ -911,6 +916,7 @@ v3-ad.ixigua.com
 v3-ad.video.yximgs.com
 v3-dc-ad.ixigua.com
 v3.gdt.qq.com
+v3mi.gdt.qq.com
 v6-ad.ixigua.com
 v6-dc-ad.ixigua.com
 v6ii.gdt.qq.com
