@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 可选加强清单：国内 App 广告域名（anti-AD 筛选）
-#  更新 2026-12-30 ｜ 939 条
+#  更新 2027-01-02 ｜ 942 条
 # ------------------------------------------------------------
 #  主规则 jinx-ad-only.txt 覆盖不到的长尾国内广告域名，从 anti-AD
 #  （112k 域名）里筛「名字带广告标识」的挑出来，不含统计/业务域名。
@@ -329,6 +329,7 @@ ads-api-o.api.leiniao.com
 ads-api-t.my7v.com
 ads-api.duolingo.com
 ads-api.production.nebula-drupal.stuff.co.nz
+ads-api.tiktok.com
 ads-api.twitter.com
 ads-api.videojj.com
 ads-api.videy.co
@@ -356,6 +357,7 @@ ads-pixiv.net
 ads-sdk-api.ranfenghd.com
 ads-sdk-cn.upltv.com
 ads-sdk.upltv.com
+ads-sg.tiktok.com
 ads-shopping.shouqianba.com
 ads-static.conde.digital
 ads-static.xhscdn.com
@@ -462,6 +464,7 @@ ads.stickyadstv.com
 ads.supfast.net
 ads.talksport.com
 ads.tikpage.com
+ads.tiktok.com
 ads.traffichunt.com
 ads.trafficjunky.net
 ads.travelaudience.com

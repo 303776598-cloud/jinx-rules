@@ -1,6 +1,6 @@
 # ============================================================
 #  Jinx 合并全集：广告 + 国内加强 + 激励广告 + 统计埋点（All-in-One）
-#  更新 2026-12-30 ｜ 2082 条
+#  更新 2027-01-02 ｜ 2085 条
 # ------------------------------------------------------------
 #  这是一个文件合并了下面几份清单，只想用一条订阅就填本地址：
 #   · jinx-ad-only.txt     主广告规则（全球 + 国内广告 SDK）
@@ -467,6 +467,7 @@ ads-api-t.my7v.com
 ads-api.duolingo.com
 ads-api.kidsnote.com
 ads-api.production.nebula-drupal.stuff.co.nz
+ads-api.tiktok.com
 ads-api.twitter.com
 ads-api.videojj.com
 ads-api.videy.co
@@ -514,6 +515,7 @@ ads-sdk.nianticlabs.com
 ads-sdk.upltv.com
 ads-segment-profile-noneu.truecaller.com
 ads-server.mxplay.com
+ads-sg.tiktok.com
 ads-shopping.shouqianba.com
 ads-static.conde.digital
 ads-static.phonepe.com
@@ -648,6 +650,7 @@ ads.supfast.net
 ads.talksport.com
 ads.taptapnetworks.com
 ads.tikpage.com
+ads.tiktok.com
 ads.traffichunt.com
 ads.trafficjunky.net
 ads.travelaudience.com
